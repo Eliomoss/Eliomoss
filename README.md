@@ -18,13 +18,7 @@
 >
 > 官网：https://lysandrazyq.github.io/tokenfield/
 
-## 🧰 技术栈
-
-<p>
-  <img src="https://skillicons.dev/icons?i=swift,python,typescript,javascript,html,css,git,github,vscode,apple" alt="tech stack" />
-</p>
-
-## ⚡ AI Token 消耗（Tokenfield 本地生成）
+## ⚡ AI Token 消耗
 
 <p align="center">
   <picture>
