@@ -14,7 +14,7 @@
 
 喜欢折腾 Apple 生态和各种 AI 编程工具，遇到顺手的小痛点，就自己写个轻量、纯本地的 macOS 原生小工具来解决。
 
-- 🛠️ **最近在做**：持续打磨开源的 [Tokenfield（额度终端）](https://github.com/Lysandrazyq/tokenfield) —— 缩在 Mac 菜单栏里，一眼看 5 个 AI 工具进度和剩余额度，顺手生成下面这两张主页 Token 卡片。
+- 🛠️ **最近在做**：持续打磨开源的 [Tokenfield（额度终端）](https://github.com/Lysandrazyq/tokenfield) —— 缩在 Mac 菜单栏里，一眼看内置 5 源与第三方 AI 工具的实时进度、5h / 7d 双池剩余额度与近 12 周热力图，顺手生成下面这两张主页 Token 卡片。
 - 💡 **关注方向**：Apple 生态原生应用 · AI 效率工作流 · 本地优先的隐私工具。
 - 💬 **欢迎交流**：有建议或想法欢迎直接提 Issue，也可以在 [X (@Lysandra_zyq)](https://x.com/Lysandra_zyq) 找到我。
 
@@ -39,12 +39,12 @@
   <tr>
     <td width="44%" valign="middle">
       <a href="https://lysandrazyq.github.io/tokenfield/">
-        <img src="https://lysandrazyq.github.io/tokenfield/assets/mac-live-progress-web.jpg" alt="Tokenfield macOS 实机界面" width="100%" />
+        <img src="https://lysandrazyq.github.io/tokenfield/assets/mac-live-progress-web.jpg?v=112" alt="Tokenfield macOS 实机界面" width="100%" />
       </a>
     </td>
     <td width="56%" valign="middle">
       <h3><a href="https://github.com/Lysandrazyq/tokenfield">Tokenfield（额度终端）</a></h3>
-      <p>面向 macOS（Apple 芯片）的开源 AI 编程助手小工具：顶部菜单栏看 Claude Code / Codex / Gemini CLI / Cursor / Antigravity 实时进度与 5h / 7d 剩余额度，顺手汇总多币种订阅账单，还能纯本地生成明暗 SVG 卡片推到 GitHub 主页。<b>只读本地、零对话上传。</b></p>
+      <p>面向 macOS（Apple 芯片）的开源原生 AI 编程助手小工具：支持 Antigravity / Codex / Claude Code / Gemini CLI / Cursor 及第三方 Agent 本机只读桥接（支持自定义简称与空闲自动隐藏），顶部菜单栏一眼看实时进度与 5h / 7d 双池剩余额度，顺手汇总多币种订阅账单并纯本地生成明暗 SVG 卡片推到 GitHub 主页。<b>只读本地、零对话上传。</b></p>
       <p>
         👉 <a href="https://lysandrazyq.github.io/tokenfield/"><b>项目官网</b></a> ·
         <a href="https://github.com/Lysandrazyq/tokenfield"><b>GitHub 源码</b></a> ·
