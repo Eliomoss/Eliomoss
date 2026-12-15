@@ -28,4 +28,5 @@
 {"date":"2026-12-11","claude_code":0,"codex":0,"gemini_cli":0,"cursor":0,"antigravity":0,"third_party":{"deepseek-harness":3511703},"total":3511703}
 {"date":"2026-12-12","claude_code":0,"codex":78945572,"gemini_cli":0,"cursor":0,"antigravity":0,"third_party":{"deepseek-harness":19909423},"total":98854995,"estimated_cost_usd":12.611}
 {"date":"2026-12-13","claude_code":0,"codex":42962188,"gemini_cli":0,"cursor":0,"antigravity":179692200,"third_party":{"deepseek-harness":27543706,"opencode":1626170},"total":251824264,"estimated_cost_usd":29.324}
-{"date":"2026-12-14","claude_code":0,"codex":31363651,"gemini_cli":0,"cursor":0,"antigravity":60173217,"third_party":{"deepseek-harness":130376905},"total":221913773,"estimated_cost_usd":14.566}
+{"date":"2026-12-14","claude_code":0,"codex":31363651,"gemini_cli":0,"cursor":0,"antigravity":60173217,"third_party":{"deepseek-harness":212966995},"total":304503863,"estimated_cost_usd":14.566}
+{"date":"2026-12-15","claude_code":0,"codex":67489460,"gemini_cli":0,"cursor":0,"antigravity":333199,"third_party":{"deepseek-harness":85332944},"total":153155603,"estimated_cost_usd":10.7529}
