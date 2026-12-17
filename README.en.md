@@ -16,7 +16,7 @@ Indie developer crafting native macOS apps and quiet, local-first tools for ever
 
 - 🛠️ **Building**: [Tokenfield](https://github.com/Lysandrazyq/tokenfield/blob/main/README.en.md) — a native menu bar companion for macOS that tracks live progress, dual-pool 5h / 7d quotas, and 12-week heatmaps across five built-in AI coding tools plus third-party agents, and renders the live token cards below right on your Mac.
 - 💡 **Focus**: Native Apple platforms · SwiftUI craft · Privacy-first local utilities.
-- 💬 **Say hi**: Open an issue on any project, or reach me on [X (@Lysandra_zyq)](https://x.com/Lysandra_zyq).
+- 💬 **Say hi**: Open an issue on any project.
 
 ## ⚡ AI Token Usage
 
