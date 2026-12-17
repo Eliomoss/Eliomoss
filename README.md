@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-zh-dark.svg?v=3" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=5" />
-    <img alt="你好，我是Elio" src="assets/header-light.svg?v=5" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-zh-dark.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=6" />
+    <img alt="你好，我是Elio" src="assets/header-light.svg?v=6" width="100%" />
   </picture>
 </p>
 
@@ -10,16 +10,21 @@
   <b>简体中文</b> · <a href="README.en.md">English</a>
 </p>
 
-## 👋 关于我
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-about-light.svg" />
+    <img alt="关于我" src="assets/win-about-light.svg" width="100%" />
+  </picture>
+</p>
 
-喜欢折腾 Apple 生态和各种 AI 编程工具，遇到顺手的小痛点，就自己写个轻量、纯本地的 macOS 原生小工具来解决。
-
-- 🛠️ **最近在做**：持续打磨开源的 [Tokenfield（额度终端）](https://github.com/Eliomoss/tokenfield) —— 缩在 Mac 菜单栏里，一眼看内置 5 源与第三方 AI 工具的实时进度、5h / 7d 双池剩余额度与近 12 周热力图，顺手生成下面这两张主页 Token 卡片。
-- 💡 **关注方向**：Apple 生态原生应用 · AI 效率工作流 · 本地优先的隐私工具。
-- 💬 **欢迎交流**：有建议或想法欢迎直接提 Issue。
--  **Skills:** Swift / SwiftUI / macOS / Shell
-
-## ⚡ AI Token 消耗
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-token-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-token-light.svg" />
+    <img alt="AI Token 消耗" src="assets/win-token-light.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -34,7 +39,13 @@
   </picture>
 </p>
 
-## 🚀 正在开发
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-dev-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-dev-light.svg" />
+    <img alt="正在开发" src="assets/win-dev-light.svg" width="100%" />
+  </picture>
+</p>
 
 <table>
   <tr>
@@ -65,7 +76,13 @@
   </tr>
 </table>
 
-## 📊 代码与活跃概览
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-metrics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-metrics-light.svg" />
+    <img alt="代码与活跃概览" src="assets/win-metrics-light.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
