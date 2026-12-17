@@ -20,6 +20,22 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-neofetch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-neofetch-light.svg" />
+    <img alt="neofetch" src="assets/win-neofetch-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-skills-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-skills-light.svg" />
+    <img alt="Skills" src="assets/win-skills-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/win-token-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/win-token-light.svg" />
     <img alt="AI Token 消耗" src="assets/win-token-light.svg" width="100%" />
@@ -36,6 +52,14 @@
     <source media="(prefers-color-scheme: dark)" srcset="tokenfield/daily-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="tokenfield/daily.svg" />
     <img alt="Tokenfield 每日 Token 消耗" src="tokenfield/daily.svg" width="49%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-bottom-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-bottom-light.svg" />
+    <img alt="" src="assets/win-bottom-light.svg" width="100%" />
   </picture>
 </p>
 
@@ -78,6 +102,14 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-bottom-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-bottom-light.svg" />
+    <img alt="" src="assets/win-bottom-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/win-metrics-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/win-metrics-light.svg" />
     <img alt="代码与活跃概览" src="assets/win-metrics-light.svg" width="100%" />
@@ -91,3 +123,18 @@
     <img alt="GitHub 代码与活跃概览" src="metrics/github-metrics-zh.svg" width="100%" />
   </picture>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-bottom-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-bottom-light.svg" />
+    <img alt="" src="assets/win-bottom-light.svg" width="100%" />
+  </picture>
+</p>
+
+<details>
+<summary>🛠️ 我的装备 / My Setup</summary>
+
+macOS · Swift/SwiftUI · Shell · AI 编程工具（Codex / Antigravity / DeepSeek）
+
+</details>
