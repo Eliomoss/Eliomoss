@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img alt="Hi, I'm 南心Lysandra" src="assets/banner-light.svg" width="100%" />
+    <img alt="Hi, I'm Elio" src="assets/banner-light.svg" width="100%" />
   </picture>
 </p>
 
@@ -14,7 +14,7 @@
 
 Indie developer crafting native macOS apps and quiet, local-first tools for everyday AI coding workflows.
 
-- 🛠️ **Building**: [Tokenfield](https://github.com/Lysandrazyq/tokenfield/blob/main/README.en.md) — a native menu bar companion for macOS that tracks live progress, dual-pool 5h / 7d quotas, and 12-week heatmaps across five built-in AI coding tools plus third-party agents, and renders the live token cards below right on your Mac.
+- 🛠️ **Building**: [Tokenfield](https://github.com/Eliomoss/tokenfield/blob/main/README.en.md) — a native menu bar companion for macOS that tracks live progress, dual-pool 5h / 7d quotas, and 12-week heatmaps across five built-in AI coding tools plus third-party agents, and renders the live token cards below right on your Mac.
 - 💡 **Focus**: Native Apple platforms · SwiftUI craft · Privacy-first local utilities.
 - 💬 **Say hi**: Open an issue on any project.
 
@@ -38,19 +38,19 @@ Indie developer crafting native macOS apps and quiet, local-first tools for ever
 <table>
   <tr>
     <td width="44%" valign="middle">
-      <a href="https://lysandrazyq.github.io/tokenfield/?lang=en">
-        <img src="https://lysandrazyq.github.io/tokenfield/assets/mac-live-progress-web.jpg?v=112" alt="Tokenfield for macOS" width="100%" />
+      <a href="https://eliomoss.github.io/tokenfield/?lang=en">
+        <img src="https://eliomoss.github.io/tokenfield/assets/mac-live-progress-web.jpg?v=112" alt="Tokenfield for macOS" width="100%" />
       </a>
     </td>
     <td width="56%" valign="middle">
-      <h3><a href="https://github.com/Lysandrazyq/tokenfield/blob/main/README.en.md">Tokenfield for macOS</a></h3>
+      <h3><a href="https://github.com/Eliomoss/tokenfield/blob/main/README.en.md">Tokenfield for macOS</a></h3>
       <p>Glanceable progress. Effortless quota tracking. A native open-source Apple Silicon companion for Antigravity, Codex, Claude Code, Gemini CLI, Cursor, and first-class third-party agents — featuring an auto-hiding menu bar capsule with custom short tags, dual-arc 5h/7d quotas, 12-week heatmaps, multi-currency subscription tracking, and local SVG GitHub cards. <b>Local-first. Zero prompt uploads.</b></p>
       <p>
-        👉 <a href="https://lysandrazyq.github.io/tokenfield/?lang=en"><b>Website</b></a> ·
-        <a href="https://github.com/Lysandrazyq/tokenfield/blob/main/README.en.md"><b>Source on GitHub</b></a> ·
-        <a href="https://github.com/Lysandrazyq/tokenfield/releases/latest"><b>Download DMG</b></a>
+        👉 <a href="https://eliomoss.github.io/tokenfield/?lang=en"><b>Website</b></a> ·
+        <a href="https://github.com/Eliomoss/tokenfield/blob/main/README.en.md"><b>Source on GitHub</b></a> ·
+        <a href="https://github.com/Eliomoss/tokenfield/releases/latest"><b>Download DMG</b></a>
       </p>
-      <p><code>brew install --cask lysandrazyq/tap/tokenfield</code></p>
+      <p><code>brew install --cask eliomoss/tap/tokenfield</code></p>
       <p>
         <a href="https://www.producthunt.com/products/tokenfield?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-tokenfield" target="_blank" rel="noopener noreferrer">
           <picture>
