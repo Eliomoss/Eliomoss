@@ -16,7 +16,7 @@
 
 - 🛠️ **最近在做**：持续打磨开源的 [Tokenfield（额度终端）](https://github.com/Lysandrazyq/tokenfield) —— 缩在 Mac 菜单栏里，一眼看内置 5 源与第三方 AI 工具的实时进度、5h / 7d 双池剩余额度与近 12 周热力图，顺手生成下面这两张主页 Token 卡片。
 - 💡 **关注方向**：Apple 生态原生应用 · AI 效率工作流 · 本地优先的隐私工具。
-- 💬 **欢迎交流**：有建议或想法欢迎直接提 Issue，也可以在 [X (@Lysandra_zyq)](https://x.com/Lysandra_zyq) 找到我。
+- 💬 **欢迎交流**：有建议或想法欢迎直接提 Issue。
 
 ## ⚡ AI Token 消耗
 
