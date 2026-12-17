@@ -17,6 +17,7 @@
 - 🛠️ **最近在做**：持续打磨开源的 [Tokenfield（额度终端）](https://github.com/Eliomoss/tokenfield) —— 缩在 Mac 菜单栏里，一眼看内置 5 源与第三方 AI 工具的实时进度、5h / 7d 双池剩余额度与近 12 周热力图，顺手生成下面这两张主页 Token 卡片。
 - 💡 **关注方向**：Apple 生态原生应用 · AI 效率工作流 · 本地优先的隐私工具。
 - 💬 **欢迎交流**：有建议或想法欢迎直接提 Issue。
+-  **Skills:** Swift / SwiftUI / macOS / Shell
 
 ## ⚡ AI Token 消耗
 
@@ -71,15 +72,5 @@
     <source media="(prefers-color-scheme: dark)" srcset="metrics/github-metrics-zh-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="metrics/github-metrics-zh.svg" />
     <img alt="GitHub 代码与活跃概览" src="metrics/github-metrics-zh.svg" width="100%" />
-  </picture>
-</p>
-
-## 🏙️ 3D 贡献城市
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view-zh.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-zh.svg" />
-    <img alt="3D 贡献城市" src="profile-3d-contrib/profile-night-view-zh.svg" width="100%" />
   </picture>
 </p>
