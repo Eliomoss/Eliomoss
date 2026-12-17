@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img alt="Hi, I'm Elio" src="assets/banner-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-zh-dark.svg?v=6" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=8" />
+    <img alt="Hi, I'm Elio" src="assets/header-light.svg?v=8" width="100%" />
   </picture>
 </p>
 
@@ -10,15 +10,37 @@
   <a href="README.md">简体中文</a> · <b>English</b>
 </p>
 
-## 👋 About Me
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-about-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-about-en-light.svg" />
+    <img alt="About Me" src="assets/win-about-en-light.svg" width="100%" />
+  </picture>
+</p>
 
-Indie developer crafting native macOS apps and quiet, local-first tools for everyday AI coding workflows.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-neofetch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-neofetch-light.svg" />
+    <img alt="neofetch" src="assets/win-neofetch-light.svg" width="100%" />
+  </picture>
+</p>
 
-- 🛠️ **Building**: [Tokenfield](https://github.com/Eliomoss/tokenfield/blob/main/README.en.md) — a native menu bar companion for macOS that tracks live progress, dual-pool 5h / 7d quotas, and 12-week heatmaps across five built-in AI coding tools plus third-party agents, and renders the live token cards below right on your Mac.
-- 💡 **Focus**: Native Apple platforms · SwiftUI craft · Privacy-first local utilities.
-- 💬 **Say hi**: Open an issue on any project.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-skills-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-skills-light.svg" />
+    <img alt="Skills" src="assets/win-skills-light.svg" width="100%" />
+  </picture>
+</p>
 
-## ⚡ AI Token Usage
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-token-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-token-en-light.svg" />
+    <img alt="AI Token Usage" src="assets/win-token-en-light.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -33,7 +55,21 @@ Indie developer crafting native macOS apps and quiet, local-first tools for ever
   </picture>
 </p>
 
-## 🚀 Featured Project
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-bottom-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-bottom-light.svg" />
+    <img alt="" src="assets/win-bottom-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-dev-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-dev-en-light.svg" />
+    <img alt="Featured Project" src="assets/win-dev-en-light.svg" width="100%" />
+  </picture>
+</p>
 
 <table>
   <tr>
@@ -44,7 +80,7 @@ Indie developer crafting native macOS apps and quiet, local-first tools for ever
     </td>
     <td width="56%" valign="middle">
       <h3><a href="https://github.com/Eliomoss/tokenfield/blob/main/README.en.md">Tokenfield for macOS</a></h3>
-      <p>Glanceable progress. Effortless quota tracking. A native open-source Apple Silicon companion for Antigravity, Codex, Claude Code, Gemini CLI, Cursor, and first-class third-party agents — featuring an auto-hiding menu bar capsule with custom short tags, dual-arc 5h/7d quotas, 12-week heatmaps, multi-currency subscription tracking, and local SVG GitHub cards. <b>Local-first. Zero prompt uploads.</b></p>
+      <p>Glanceable progress. Effortless quota tracking. A native open-source Apple Silicon companion for Antigravity / Codex / Claude Code / Gemini CLI / Cursor and third-party agents via a local read-only bridge (custom short names, auto-hide when idle) — live progress and dual-pool 5h / 7d quotas at a glance in the menu bar, multi-currency subscription billing, and local-only light/dark SVG cards pushed to your GitHub profile. <b>Read-only, local, zero conversation uploads.</b></p>
       <p>
         👉 <a href="https://eliomoss.github.io/tokenfield/?lang=en"><b>Website</b></a> ·
         <a href="https://github.com/Eliomoss/tokenfield/blob/main/README.en.md"><b>Source on GitHub</b></a> ·
@@ -64,7 +100,21 @@ Indie developer crafting native macOS apps and quiet, local-first tools for ever
   </tr>
 </table>
 
-## 📊 GitHub Activity Overview
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-bottom-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-bottom-light.svg" />
+    <img alt="" src="assets/win-bottom-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-metrics-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-metrics-en-light.svg" />
+    <img alt="GitHub Activity Overview" src="assets/win-metrics-en-light.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -74,12 +124,17 @@ Indie developer crafting native macOS apps and quiet, local-first tools for ever
   </picture>
 </p>
 
-## 🏙️ 3D Contribution Skyline
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green.svg" />
-    <img alt="3D Contribution Skyline" src="profile-3d-contrib/profile-night-view.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/win-bottom-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/win-bottom-light.svg" />
+    <img alt="" src="assets/win-bottom-light.svg" width="100%" />
   </picture>
 </p>
+
+<details>
+<summary>🛠️ 我的装备 / My Setup</summary>
+
+macOS · Swift/SwiftUI · Shell · AI 编程工具（Codex / Antigravity / DeepSeek）
+
+</details>
