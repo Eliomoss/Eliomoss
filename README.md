@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-zh-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=4" />
-    <img alt="你好，我是Elio" src="assets/header-light.svg?v=4" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-zh-dark.svg?v=3" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=5" />
+    <img alt="你好，我是Elio" src="assets/header-light.svg?v=5" width="100%" />
   </picture>
 </p>
 
